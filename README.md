@@ -36,6 +36,7 @@ public class Gradecompm {
    // Student Information Method with Parameters
    
    public static void studInfo(String num, String name, String course, String year) {
+   
        System.out.println("Student Number  :" + num);
        System.out.println("Student Name    :" + name);
        System.out.println("Course          :" + course);
