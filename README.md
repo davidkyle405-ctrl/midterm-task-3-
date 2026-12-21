@@ -71,6 +71,7 @@ public class Gradecompm {
        return letter;
    }
    public static void displayResult(double tempAve) {
+   
        double a = tempAve;
        String remarks = getRemarks(a);
        String letter = getEquiv(a);
@@ -80,6 +81,7 @@ public class Gradecompm {
    }
  
    public static void main(String[] args) {
+   
        Scanner sc = new Scanner(System.in);
 
        System.out.print("Enter Student Number: ");
