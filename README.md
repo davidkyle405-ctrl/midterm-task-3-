@@ -12,15 +12,22 @@ import java.util.Scanner;
 public class Gradecompm {
 
    public static double getAverage(double gr1, double gr2, double gr3) {
+   
        double ave = (gr1 + gr2 + gr3) / 3 
+       
        return ave;
        
    }
    public static String getRemarks(double ave) {
+
        String remarks;
+       
        if (ave >= 60) {
+       
            remarks = "Passed";
+           
        } else {
+       
            remarks = "Failed";
        }
        return remarks;
@@ -30,8 +37,11 @@ public class Gradecompm {
    
    public static void studInfo(String num, String name, String course, String year) {
        System.out.println("Student Number  :" + num);
+       
        System.out.println("Student Name    :" + name);
+       
        System.out.println("Course          :" + course);
+       
        System.out.println("Year Level      :" + year);
    }
    // Letter Grade Method with Parameter
