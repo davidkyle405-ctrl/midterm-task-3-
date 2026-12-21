@@ -37,25 +37,34 @@ public class Gradecompm {
    
    public static void studInfo(String num, String name, String course, String year) {
        System.out.println("Student Number  :" + num);
-       
        System.out.println("Student Name    :" + name);
-       
        System.out.println("Course          :" + course);
-       
        System.out.println("Year Level      :" + year);
    }
    // Letter Grade Method with Parameter
+   
    public static String getEquiv(double ave) {
+    
        String letter;
+       
        if (ave >= 90) {
+       
            letter = "A";
+           
        } else if (ave >= 83) {
+       
            letter = "B";
+           
        } else if (ave >= 75) {
+       
            letter = "C";
+           
        } else if (ave >= 60) {
+       
            letter = "D";
+           
        } else {
+     
            letter = "F";
        }
        return letter;
