@@ -10,9 +10,11 @@ and remarks using methods, and displays the result.
 import java.util.Scanner;
  
 public class Gradecompm {
+
    public static double getAverage(double gr1, double gr2, double gr3) {
-       double ave = (gr1 + gr2 + gr3) / 3;
+       double ave = (gr1 + gr2 + gr3) / 3 
        return ave;
+       
    }
    public static String getRemarks(double ave) {
        String remarks;
@@ -22,8 +24,10 @@ public class Gradecompm {
            remarks = "Failed";
        }
        return remarks;
-   }
+   }      
+   
    // Student Information Method with Parameters
+   
    public static void studInfo(String num, String name, String course, String year) {
        System.out.println("Student Number  :" + num);
        System.out.println("Student Name    :" + name);
